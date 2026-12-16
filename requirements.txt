@@ -1,0 +1,5 @@
+Django>=5.2,<7.0
+djangorestframework>=3.15,<4.0
+djangorestframework-simplejwt>=5.3,<6.0
+# Optional for PostgreSQL production setup:
+# psycopg[binary]>=3.2
